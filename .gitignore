@@ -1,0 +1,7 @@
+/build/
+/snake
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
